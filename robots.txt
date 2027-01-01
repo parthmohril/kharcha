@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://parthmohril.github.io/kharcha/sitemap.xml

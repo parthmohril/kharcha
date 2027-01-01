@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Kharcha (Saffron Ledger)</title>
+    <style>
+        :root {
+            --bg-color: #FBF8EE;
+            --surface-color: #FFFFFF;
+            --text-primary: #2C2622;
+            --text-secondary: #6B625B;
+            --accent-saffron: #FFA726;
+            --accent-tertiary: #D47E30;
+            --accent-sage: #3E8251;
+            --border-color: #EFE6D8;
+            --badge-bg: #F4EEDC;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-color: #191816;
+                --surface-color: #23211F;
+                --text-primary: #EDE6DF;
+                --text-secondary: #A89F97;
+                --accent-saffron: #FFB74D;
+                --accent-tertiary: #E5984A;
+                --accent-sage: #6FB58F;
+                --border-color: #332E2A;
+                --badge-bg: #2C2825;
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.65;
+            padding: 32px 20px;
+        }
+
+        .container {
+            max-width: 780px;
+            margin: 0 auto;
+        }
+
+        header {
+            margin-bottom: 36px;
+            text-align: center;
+        }
+
+        .logo-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--badge-bg);
+            color: var(--accent-tertiary);
+            padding: 6px 16px;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            margin-bottom: 14px;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+            color: var(--text-primary);
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            color: var(--text-secondary);
+        }
+
+        .effective-date {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            margin-top: 6px;
+        }
+
+        .card {
+            background: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+        }
+
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 14px;
+            margin: 24px 0;
+        }
+
+        .pillar-card {
+            background: var(--badge-bg);
+            padding: 16px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            text-align: center;
+        }
+
+        .pillar-icon {
+            font-size: 1.6rem;
+            margin-bottom: 8px;
+        }
+
+        .pillar-title {
+            font-weight: 700;
+            font-size: 0.95rem;
+            margin-bottom: 4px;
+        }
+
+        .pillar-desc {
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+            line-height: 1.4;
+        }
+
+        h2 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        p {
+            margin-bottom: 14px;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        p strong {
+            color: var(--text-primary);
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 16px;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        li strong {
+            color: var(--text-primary);
+        }
+
+        .highlight-box {
+            background: var(--badge-bg);
+            border-left: 4px solid var(--accent-saffron);
+            padding: 14px 16px;
+            border-radius: 0 8px 8px 0;
+            margin: 16px 0;
+            font-size: 0.92rem;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+
+        footer a {
+            color: var(--accent-tertiary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p style="margin-bottom: 12px;"><a href="index.html" style="color: var(--accent-tertiary); font-weight: 700; text-decoration: none;">← Back to Kharcha</a></p>
+        <header>
+            <div class="logo-badge">🛡️ Privacy First</div>
+            <h1>Privacy Policy</h1>
+            <div class="subtitle">Kharcha (formerly Saffron Ledger) — Offline Expense & Split Tracker</div>
+            <div class="effective-date">Last Updated: January 2027</div>
+        </header>
+
+        <div class="pillars-grid">
+            <div class="pillar-card">
+                <div class="pillar-icon">📴</div>
+                <div class="pillar-title">100% Offline</div>
+                <div class="pillar-desc">No network permissions. Zero bytes ever leave your device.</div>
+            </div>
+            <div class="pillar-card">
+                <div class="pillar-icon">🔒</div>
+                <div class="pillar-title">Zero Cloud Storage</div>
+                <div class="pillar-desc">All transactions and balances exist only in your local database.</div>
+            </div>
+            <div class="pillar-card">
+                <div class="pillar-icon">🚫</div>
+                <div class="pillar-title">No Ads or Trackers</div>
+                <div class="pillar-desc">Zero tracking SDKs, zero third-party telemetry, zero profiling.</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>1. Introduction & Core Philosophy</h2>
+            <p>
+                Kharcha is designed from the ground up on a fundamental belief: <strong>your personal financial data belongs solely to you</strong>.
+            </p>
+            <p>
+                Unlike traditional financial apps that require account registration, cloud syncing, or cloud storage of your statements, Kharcha operates <strong>100% locally on your device</strong>. We do not operate any backend servers, we do not require user accounts, and we do not collect, monetize, or transmit your data.
+            </p>
+            <div class="highlight-box">
+                Kharcha does not request the <code>android.permission.INTERNET</code> permission. The Android Operating System physically prohibits the app from communicating with any external server or network endpoint.
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>2. Information We Handle (On-Device Only)</h2>
+            <p>All data generated or processed by Kharcha remains strictly on your local hardware:</p>
+            <ul>
+                <li><strong>Manual Transactions:</strong> Expenses, income, categories, payment methods, tags, and notes you manually create.</li>
+                <li><strong>Shared Ledgers & Splits:</strong> Names of friends, groups, and expense share splits that you enter.</li>
+                <li><strong>User Preferences:</strong> Display name, monthly budget, starting bank balance, theme preference, and app lock configuration.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>3. Automated Transaction Detection & Permissions</h2>
+            <p>
+                Kharcha provides optional smart features to detect transactions from bank notifications and alerts. Here is exactly how permissions are handled:
+            </p>
+
+            <p><strong>A. SMS Permission (<code>RECEIVE_SMS</code>)</strong></p>
+            <ul>
+                <li><strong>Purpose:</strong> Strictly used to detect incoming transactional SMS alerts from financial institutions.</li>
+                <li><strong>Ephemeral Processing:</strong> When an SMS is received, it is processed transiently in memory by an on-device parser to extract transaction amount, merchant, and reference timestamp.</li>
+                <li><strong>Zero Storage of Raw Messages:</strong> The raw text of your SMS is <strong>never saved to disk or database</strong>. It is discarded immediately after parsing.</li>
+                <li><strong>One-Way Deduplication:</strong> To avoid recording duplicate transactions, a one-way mathematical hash (SHA-256) of the alert is generated. This hash cannot be decrypted back into the original message text.</li>
+                <li><strong>User Review Gate:</strong> All captured transactions appear in an inbox queue where you maintain final approval before adding them to your ledger.</li>
+            </ul>
+
+            <p><strong>B. Notification Listener Service (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>)</strong></p>
+            <ul>
+                <li><strong>Purpose:</strong> Optional feature to detect transaction push alerts from recognized payment apps (Google Pay, PhonePe, Paytm, BHIM, CRED, PayZapp, MobiKwik, MyJio).</li>
+                <li><strong>Strict Whitelisting:</strong> Notifications from personal messaging apps (WhatsApp, Telegram, Instagram, Gmail, etc.) are discarded immediately at the gate without inspecting their contents.</li>
+                <li><strong>Ephemeral Processing:</strong> Notification text is processed in-memory and discarded immediately.</li>
+            </ul>
+
+            <p><strong>C. Biometric Permission (<code>USE_BIOMETRIC</code>)</strong></p>
+            <ul>
+                <li>Used exclusively to verify your fingerprint or screen lock when opening the app. Biometric authentication is handled by Android's secure hardware; Kharcha never has access to your biometric prints or passcodes.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>4. Third-Party Services & Tracking</h2>
+            <p>
+                Kharcha contains <strong>zero third-party tracking, analytics, or advertising SDKs</strong>. We do not use Google Firebase Analytics, Meta SDK, AppsFlyer, Mixpanel, or advertising networks.
+            </p>
+            <p>
+                The app uses only official Google Android Jetpack and Kotlin libraries, guaranteeing total privacy from third-party telemetry.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>5. Data Retention, Backups & Deletion</h2>
+            <ul>
+                <li><strong>Data Retention:</strong> Your transaction records remain on your device for as long as you keep the app installed.</li>
+                <li><strong>Data Deletion:</strong> You have absolute control. You can reset transactions at any time inside the app, or uninstall the app to completely and irreversibly erase all application data from your device.</li>
+                <li><strong>Export:</strong> You can export your transaction history at any time to Excel (.xlsx) or CSV format. Export files are stored only in your temporary cache until shared via your chosen app.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>6. Security Measures</h2>
+            <p>Kharcha includes built-in device privacy safeguards:</p>
+            <ul>
+                <li><strong>App Lock & Screenshot Protection:</strong> When Biometric Lock is enabled, Kharcha sets <code>FLAG_SECURE</code>, preventing screenshots and hiding your financial numbers in the recent apps multitasking view.</li>
+                <li><strong>Sandboxed Database:</strong> Data is saved in Android's private app sandbox, inaccessible to other apps installed on your device.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>7. Contact & Developer Information</h2>
+            <p>
+                If you have any questions, feedback, or inquiries regarding this Privacy Policy or Kharcha, please contact the developer:
+            </p>
+            <ul>
+                <li><strong>Developer:</strong> Parth Mohril</li>
+                <li><strong>Email:</strong> <a href="mailto:mohrilparth@gmail.com" style="color: var(--accent-tertiary); font-weight: 600;">mohrilparth@gmail.com</a></li>
+                <li><strong>Releases &amp; Downloads:</strong> <a href="https://github.com/parthmohril/kharcha/releases" target="_blank" rel="noopener noreferrer" style="color: var(--accent-tertiary); font-weight: 600;">github.com/parthmohril/kharcha/releases</a></li>
+            </ul>
+        </div>
+
+        <footer>
+            <p>© 2026 Kharcha (Saffron Ledger). Crafted with care in India. 100% Offline & Private.</p>
+        </footer>
+    </div>
+</body>
+</html>
