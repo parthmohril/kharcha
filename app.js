@@ -2,7 +2,7 @@
     'use strict';
 
     const REPO = 'parthmohril/kharcha';
-    const FALLBACK_VERSION = 'v0.1.17';
+    const FALLBACK_VERSION = 'v1.0.0';
     const FALLBACK_URL = `https://github.com/${REPO}/releases/latest`;
 
     const toastEl = document.getElementById('toast');
