@@ -409,12 +409,12 @@
             const assets = Array.isArray(data.assets) ? data.assets : [];
             const apk = assets.find((a) => a.name && a.name.endsWith('.apk'));
             const sha = assets.find((a) => a.name && a.name.endsWith('.sha256'));
-            if (apk) {
+            if (apk && typeof apk.browser_download_url === 'string' && apk.browser_download_url.startsWith(`https://github.com/${REPO}/releases/download/`)) {
                 latestUrl = apk.browser_download_url;
                 document.querySelectorAll('.js-download-btn').forEach((b) => { b.href = latestUrl; });
                 document.querySelectorAll('.js-apk-size').forEach((el) => { el.textContent = `${(apk.size / (1024 * 1024)).toFixed(1)} MB`; });
             }
-            if (sha) {
+            if (sha && typeof sha.browser_download_url === 'string' && sha.browser_download_url.startsWith(`https://github.com/${REPO}/releases/download/`)) {
                 const sr = await fetch(sha.browser_download_url, { signal: controller?.signal });
                 if (sr.ok) {
                     const hash = (await sr.text()).trim().split(/\s+/)[0];
