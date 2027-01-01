@@ -72,23 +72,46 @@
 
             <div class="nav-actions">
                 <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle theme" title="Toggle Spiced Chai / Warm Dark">◐</button>
-                <a href="#download" class="nav-cta">Get APK</a>
+                <a href="#download" class="nav-cta nav-cta-desktop">Get APK</a>
             </div>
         </nav>
     </header>
 
     <main id="top">
         <!-- ═══════════════════════════════════════════
-             HERO — SPICED CHAI CREAM
+             HERO — OPTION C: SAFFRON POSTER + BURSTING PHONE
         ════════════════════════════════════════════ -->
         <section class="hero-band">
             <div class="hero-inner container">
-                <div class="hero-left">
-                    <div class="hero-stamps">
-                        <span class="ink-badge">खर्चा · KHARCHA</span>
-                        <span class="ink-badge badge-green">● ANDROID 8.0+</span>
-                        <span class="ink-badge badge-terra">0% INTERNET</span>
+                <!-- Visual Poster Stage (Top on mobile, Right on desktop) -->
+                <div class="hero-art" aria-hidden="true">
+                    <div class="poster-stage">
+                        <div class="poster-ring"></div>
+                        <span class="p-chip p-chip-l">−₹420 Swiggy</span>
+                        <span class="p-chip p-chip-r">🛡️ 0 KB Sent</span>
+                        <span class="p-chai">☕</span>
+
+                        <div class="burst-phone">
+                            <div class="bp-top"><span>Insights</span><span>DEC</span></div>
+                            <div class="bp-pulse">
+                                <small>MONTHLY SPEND</small>
+                                <strong>₹7,116</strong>
+                                <div class="bp-bar"><i></i></div>
+                            </div>
+                            <div class="bp-tm">
+                                <div class="bp-tm-a">Bills<br>54%</div>
+                                <div class="bp-tm-r">
+                                    <div class="bp-tm-b">Food 20%</div>
+                                    <div class="bp-tm-c">Shop 11%</div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
+                </div>
+
+                <!-- Tight Editorial Copy (Bottom on mobile, Left on desktop) -->
+                <div class="hero-left">
+                    <div class="hero-eyebrow"><span class="live-dot"></span>खर्चा · ANDROID 8.0+ · 0% INTERNET</div>
 
                     <h1 class="display-xl">
                         Every rupee,<br>
@@ -96,60 +119,24 @@
                     </h1>
 
                     <p class="hero-lead">
-                        Track manually with <strong>zero permissions</strong> — or opt into on-device bank alerts. Zero servers, zero ads.
+                        Offline tracking, optional alerts &amp; 9+ charts — zero cloud, zero ads.
                     </p>
 
-                    <div class="cta-row">
-                        <a href="https://github.com/parthmohril/kharcha/releases/latest" class="btn-ink js-download-btn">
+                    <div class="cta-row hero-cta-row">
+                        <a href="https://github.com/parthmohril/kharcha/releases/latest" class="btn-saffron btn-hero js-download-btn">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
                                 <polyline points="7 10 12 15 17 10"/>
                                 <line x1="12" y1="15" x2="12" y2="3"/>
                             </svg>
                             <span>Download APK</span>
-                            <span class="btn-tag js-version-pill">v1.0.0</span>
+                            <span class="btn-tag dark js-version-pill">v1.0.0</span>
                         </a>
-                        <button type="button" class="btn-outline js-copy-link">Copy for Android</button>
+                        <button type="button" class="btn-outline copy-desktop-only js-copy-link">Copy for Android</button>
                     </div>
 
+                    <p class="micro-trust">Signed release · No INTERNET permission</p>
                     <p class="desktop-note">📱 <strong>Android app only</strong> — transfer the APK or copy the link to your phone.</p>
-                </div>
-
-                <!-- Illustrated Chai + Receipt Desk -->
-                <div class="hero-art" aria-hidden="true">
-                    <div class="desk-scene">
-                        <div class="poster-sun"></div>
-                        <svg class="chai-svg" viewBox="0 0 120 140">
-                            <g class="steam-group">
-                                <path class="steam s1" d="M44 38 C38 26, 52 18, 46 6" fill="none" stroke="var(--tertiary)" stroke-width="3" stroke-linecap="round"/>
-                                <path class="steam s2" d="M62 36 C56 22, 70 14, 64 2" fill="none" stroke="var(--tertiary)" stroke-width="3" stroke-linecap="round"/>
-                                <path class="steam s3" d="M78 40 C74 28, 86 22, 80 12" fill="none" stroke="var(--tertiary)" stroke-width="2.5" stroke-linecap="round"/>
-                            </g>
-                            <path d="M28 50 L92 50 L82 118 L38 118 Z" fill="var(--surface)" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>
-                            <path d="M31 64 L89 64 L80 115 L40 115 Z" fill="var(--tertiary)"/>
-                            <rect x="30" y="59" width="60" height="8" rx="4" fill="var(--primary-container)" stroke="var(--ink)" stroke-width="2"/>
-                            <line x1="48" y1="68" x2="50" y2="112" stroke="var(--ink)" stroke-width="2" opacity="0.22"/>
-                            <line x1="60" y1="68" x2="60" y2="112" stroke="var(--ink)" stroke-width="2" opacity="0.22"/>
-                            <line x1="72" y1="68" x2="70" y2="112" stroke="var(--ink)" stroke-width="2" opacity="0.22"/>
-                            <ellipse cx="60" cy="122" rx="48" ry="9" fill="var(--primary-container)" stroke="var(--ink)" stroke-width="3"/>
-                        </svg>
-
-                        <div class="hero-receipt">
-                            <div class="hr-head"><span>MY LEDGER</span><span>09:41</span></div>
-                            <div class="hr-line"></div>
-                            <div class="hr-item"><span>Netflix</span><strong class="c-terra">−₹649</strong></div>
-                            <div class="hr-item"><span>Uber Ride</span><strong class="c-terra">−₹320</strong></div>
-                            <div class="hr-item"><span>Salary</span><strong class="c-sage">+₹65,000</strong></div>
-                            <div class="hr-line"></div>
-                            <div class="hr-stamp">0 KB SENT</div>
-                        </div>
-
-                        <div class="coin-stack">
-                            <span class="coin c1">₹</span>
-                            <span class="coin c2"></span>
-                            <span class="coin c3"></span>
-                        </div>
-                    </div>
                 </div>
             </div>
             <div class="tear-edge tear-bg-to-pine" aria-hidden="true"></div>
