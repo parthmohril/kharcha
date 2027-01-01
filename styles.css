@@ -523,7 +523,9 @@ code { font-family: var(--font-mono); font-size: 0.84em; }
 .faq-item summary::-webkit-details-marker { display: none; }
 .faq-item summary span { font-family: var(--font-body); font-size: 1.2rem; transition: transform 0.2s ease; }
 .faq-item[open] summary span { transform: rotate(45deg); }
+.faq-item[hidden] { display: none; }
 .faq-item p { margin-top: 8px; font-size: 0.9rem; color: var(--ink-soft); max-width: 620px; }
+.faq-more-wrap { display: flex; justify-content: center; margin-top: 20px; }
 
 /* ─── FINALE & FOOTER ─── */
 .finale-band { background: var(--pine); color: var(--cream-ink); padding: 62px 0 70px; text-align: center; }

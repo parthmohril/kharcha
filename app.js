@@ -430,7 +430,18 @@
         finally { if (timer) clearTimeout(timer); }
     })();
 
-    // 10. Copy helpers
+    // 10. Expand/collapse extra FAQs
+    const toggleFaqsBtn = document.getElementById('toggleFaqsBtn');
+    const extraFaqs = document.querySelectorAll('.faq-extra');
+    toggleFaqsBtn?.addEventListener('click', () => {
+        const expanded = toggleFaqsBtn.getAttribute('aria-expanded') === 'true';
+        const next = !expanded;
+        extraFaqs.forEach((item) => { item.hidden = !next; });
+        toggleFaqsBtn.setAttribute('aria-expanded', String(next));
+        toggleFaqsBtn.textContent = next ? 'Show fewer FAQs −' : 'Show all 10 FAQs +';
+    });
+
+    // 11. Copy helpers
     document.querySelectorAll('.js-copy-link').forEach((btn) => {
         btn.addEventListener('click', async () => {
             try { await navigator.clipboard.writeText(latestUrl); toast('APK link copied!'); }
