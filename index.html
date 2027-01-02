@@ -130,7 +130,7 @@
                                 <line x1="12" y1="15" x2="12" y2="3"/>
                             </svg>
                             <span>Download APK</span>
-                            <span class="btn-tag dark js-version-pill">v1.0.0</span>
+                            <span class="btn-tag dark js-version-pill">v1.0.1</span>
                         </a>
                         <button type="button" class="btn-outline copy-desktop-only js-copy-link">Copy for Android</button>
                     </div>
@@ -155,7 +155,7 @@
                             Add manually.<br>
                             <em>No permissions needed.</em>
                         </h2>
-                        <p class="ch-sub">Want maximum security? Skip SMS &amp; notification access completely — log by tap or voice.</p>
+                        <p class="ch-sub">Want maximum security? Skip SMS permission completely — log by tap or voice.</p>
 
                         <!-- Faithful Add Expense App Mockup -->
                         <div class="app-mock add-mock">
@@ -540,7 +540,6 @@
                             <span class="vp-badge no">✕ NO NOTIFICATIONS</span>
                             <span class="vp-badge no">✕ NO SMS HISTORY</span>
                             <span class="vp-badge yes">✓ NEW ALERTS (OPT · RAM)</span>
-                            <span class="vp-badge yes">✓ PAY ALERTS (OPT)</span>
                             <span class="vp-badge yes">✓ LOCK / MIC (OPT)</span>
                         </div>
                     </div>
@@ -576,7 +575,7 @@
                 <div class="faq-list">
                     <details class="faq-item">
                         <summary>Do I have to grant SMS permission? <span>+</span></summary>
-                        <p>No! Kharcha works completely as a manual &amp; voice expense tracker with zero SMS or notification permissions.</p>
+                        <p>No! Kharcha works completely as a manual &amp; voice expense tracker with zero SMS permission.</p>
                     </details>
                     <details class="faq-item">
                         <summary>What if I change my phone or reinstall? <span>+</span></summary>
@@ -587,20 +586,16 @@
                         <p>Download the new APK and install it directly <strong>over</strong> the old one. Never uninstall first — your local data stays completely safe.</p>
                     </details>
                     <details class="faq-item">
-                        <summary>Why does Play Protect warn me? <span>+</span></summary>
-                        <p>Normal for direct APKs with SMS capability. Tap <strong>More details → Install anyway</strong>. Check App Info afterward — zero internet permission.</p>
+                        <summary>Why does Play Protect block the APK? <span>+</span></summary>
+                        <p>In India, Google Play Protect automatically blocks sideloaded APKs that support incoming bank SMS alerts — even when offline. Kharcha is heading to the Google Play Store so installs work smoothly without warnings.</p>
                     </details>
                     <details class="faq-item faq-extra" hidden>
                         <summary>Is my raw bank SMS text ever stored? <span>+</span></summary>
                         <p>Never. Alerts are parsed transiently in memory to extract the amount, merchant, and date — raw message text is discarded immediately.</p>
                     </details>
                     <details class="faq-item faq-extra" hidden>
-                        <summary>How to enable Notification Access on Android 13+? <span>+</span></summary>
-                        <p>Open <strong>App Info → ⋮ → Allow restricted settings</strong>, then toggle Kharcha in Notification Access.</p>
-                    </details>
-                    <details class="faq-item faq-extra" hidden>
                         <summary>Which banks work for auto-capture &amp; statement import? <span>+</span></summary>
-                        <p>Currently tested on <strong>HDFC</strong> bank SMS alerts and HDFC <code>.xls / .xlsx</code> statements <em>(Beta)</em>. Payment app alerts support GPay, PhonePe, Paytm, BHIM, and CRED.</p>
+                        <p>Currently tested on <strong>HDFC</strong> bank SMS alerts and HDFC <code>.xls / .xlsx</code> statements <em>(Beta)</em>.</p>
                     </details>
                     <details class="faq-item faq-extra" hidden>
                         <summary>Can I move my data from Excel or another app? <span>+</span></summary>
@@ -616,7 +611,7 @@
                     </details>
                 </div>
                 <div class="faq-more-wrap">
-                    <button type="button" class="btn-outline" id="toggleFaqsBtn" aria-expanded="false">Show all 10 FAQs +</button>
+                    <button type="button" class="btn-outline" id="toggleFaqsBtn" aria-expanded="false">Show all 9 FAQs +</button>
                 </div>
             </div>
         </section>
@@ -636,7 +631,7 @@
                 <div class="cta-row center">
                     <a href="https://github.com/parthmohril/kharcha/releases/latest" class="btn-saffron js-download-btn">
                         <span>Download APK</span>
-                        <span class="btn-tag dark js-version-pill">v1.0.0</span>
+                        <span class="btn-tag dark js-version-pill">v1.0.1</span>
                     </a>
                     <a href="https://github.com/parthmohril/kharcha/releases" target="_blank" rel="noopener noreferrer" class="btn-outline light">
                         All releases
@@ -668,7 +663,7 @@
             <div class="footer-route" aria-label="Footer links">
                 <a href="privacy.html"><span></span>Privacy</a>
                 <a href="https://github.com/parthmohril/kharcha" target="_blank" rel="noopener noreferrer"><span></span>Releases</a>
-                <a href="mailto:mohrilparth@gmail.com"><span></span>Feedback</a>
+                <a href="mailto:parthdev.apps@gmail.com"><span></span>Feedback</a>
             </div>
             <small>Built independently in India · Zero tracking on this site too.</small>
         </div>

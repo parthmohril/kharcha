@@ -6,7 +6,7 @@
 
 Kharcha is a 100% offline personal expense tracker for Android (8.0+):
 - **Zero `INTERNET` permission** — Android physically prevents data from leaving your phone.
-- **Manual & voice entry** — works completely without granting SMS or notification permissions.
+- **Manual & voice entry** — works completely without granting SMS permission.
 - **Optional auto-capture** — tested on HDFC bank SMS alerts, parsed in RAM only.
 - **9+ offline charts**, CSV import, Excel (`.xlsx`) / CSV export, and HDFC statement reconciliation (Beta).
 - **Zero ads, zero trackers, zero cloud accounts.**

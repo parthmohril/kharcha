@@ -247,7 +247,7 @@
         <div class="card">
             <h2>3. Automated Transaction Detection & Permissions</h2>
             <p>
-                Kharcha provides optional smart features to detect transactions from bank notifications and alerts. Here is exactly how permissions are handled:
+                Kharcha provides optional on-device features for incoming bank SMS alerts and voice entry. Here is exactly how permissions are handled:
             </p>
 
             <p><strong>A. SMS Permission (<code>RECEIVE_SMS</code>)</strong></p>
@@ -259,16 +259,15 @@
                 <li><strong>User Review Gate:</strong> All captured transactions appear in an inbox queue where you maintain final approval before adding them to your ledger.</li>
             </ul>
 
-            <p><strong>B. Notification Listener Service (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>)</strong></p>
-            <ul>
-                <li><strong>Purpose:</strong> Optional feature to detect transaction push alerts from recognized payment apps (Google Pay, PhonePe, Paytm, BHIM, CRED, PayZapp, MobiKwik, MyJio).</li>
-                <li><strong>Strict Whitelisting:</strong> Notifications from personal messaging apps (WhatsApp, Telegram, Instagram, Gmail, etc.) are discarded immediately at the gate without inspecting their contents.</li>
-                <li><strong>Ephemeral Processing:</strong> Notification text is processed in-memory and discarded immediately.</li>
-            </ul>
-
-            <p><strong>C. Biometric Permission (<code>USE_BIOMETRIC</code>)</strong></p>
+            <p><strong>B. Biometric Permission (<code>USE_BIOMETRIC</code>)</strong></p>
             <ul>
                 <li>Used exclusively to verify your fingerprint or screen lock when opening the app. Biometric authentication is handled by Android's secure hardware; Kharcha never has access to your biometric prints or passcodes.</li>
+            </ul>
+
+            <p><strong>C. Microphone Permission (<code>RECORD_AUDIO</code>)</strong></p>
+            <ul>
+                <li><strong>Purpose:</strong> Optional voice entry triggered only when you tap the microphone button to dictate an expense or income.</li>
+                <li><strong>No Background Recording:</strong> Kharcha never records in the background and does not store or upload audio files. Recognition is handled by your device's built-in Android speech recognizer.</li>
             </ul>
         </div>
 
@@ -306,8 +305,8 @@
                 If you have any questions, feedback, or inquiries regarding this Privacy Policy or Kharcha, please contact the developer:
             </p>
             <ul>
-                <li><strong>Developer:</strong> Parth Mohril</li>
-                <li><strong>Email:</strong> <a href="mailto:mohrilparth@gmail.com" style="color: var(--accent-tertiary); font-weight: 600;">mohrilparth@gmail.com</a></li>
+                <li><strong>Developer:</strong> Parth</li>
+                <li><strong>Email:</strong> <a href="mailto:parthdev.apps@gmail.com" style="color: var(--accent-tertiary); font-weight: 600;">parthdev.apps@gmail.com</a></li>
                 <li><strong>Releases &amp; Downloads:</strong> <a href="https://github.com/parthmohril/kharcha/releases" target="_blank" rel="noopener noreferrer" style="color: var(--accent-tertiary); font-weight: 600;">github.com/parthmohril/kharcha/releases</a></li>
             </ul>
         </div>

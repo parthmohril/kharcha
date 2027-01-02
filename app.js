@@ -2,7 +2,7 @@
     'use strict';
 
     const REPO = 'parthmohril/kharcha';
-    const FALLBACK_VERSION = 'v1.0.0';
+    const FALLBACK_VERSION = 'v1.0.1';
     const FALLBACK_URL = `https://github.com/${REPO}/releases/latest`;
 
     const toastEl = document.getElementById('toast');
@@ -310,7 +310,7 @@
     function renderVaultPerms() {
         if (!vaultPerms) return;
         const list = vaultMode === 'kharcha'
-            ? [['no', '✕ NO INTERNET'], ['no', '✕ NO NOTIFICATIONS'], ['no', '✕ NO SMS HISTORY'], ['yes', '✓ NEW ALERTS (OPT · RAM)'], ['yes', '✓ PAY ALERTS (OPT)'], ['yes', '✓ LOCK / MIC (OPT)']]
+            ? [['no', '✕ NO INTERNET'], ['no', '✕ NO NOTIFICATIONS'], ['no', '✕ NO SMS HISTORY'], ['yes', '✓ NEW ALERTS (OPT · RAM)'], ['yes', '✓ LOCK / MIC (OPT)']]
             : [['risk', '! INTERNET'], ['risk', '! NOTIFICATIONS'], ['risk', '! FULL SMS INBOX'], ['risk', '! AD_ID'], ['risk', '! ANALYTICS'], ['risk', '! CLOUD ACCOUNT']];
         vaultPerms.innerHTML = list.map(([c, t]) => `<span class="vp-badge ${c}">${t}</span>`).join('');
     }
@@ -438,7 +438,7 @@
         const next = !expanded;
         extraFaqs.forEach((item) => { item.hidden = !next; });
         toggleFaqsBtn.setAttribute('aria-expanded', String(next));
-        toggleFaqsBtn.textContent = next ? 'Show fewer FAQs −' : 'Show all 10 FAQs +';
+        toggleFaqsBtn.textContent = next ? 'Show fewer FAQs −' : 'Show all 9 FAQs +';
     });
 
     // 11. Copy helpers
